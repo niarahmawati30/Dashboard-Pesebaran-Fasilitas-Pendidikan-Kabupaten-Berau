@@ -6,5 +6,3 @@ streamlit-folium
 plotly
 openpyxl
 shapely
-pyproj
-fiona
