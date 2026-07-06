@@ -1,6 +1,6 @@
 streamlit
 pandas
-geopandas==1.0.1
+geopandas
 folium
 streamlit-folium
 plotly
